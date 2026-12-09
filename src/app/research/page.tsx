@@ -33,18 +33,7 @@ export default function Research() {
                         <div className={styles.coauthors}> Alyssa Smith, <u>Ahana Bhattacharya</u>, Holliday Sims, and Kenneth Joseph</div>
                         {/* <div className={styles.conference}></div> */}
                         <div className={styles.abstract}>
-                            <p><b>Abstract</b>: Most U.S. Twitter/X users are not exposed to, and do not engage with, much political talk on average, yet strong evidence indicates that many Americans 
-                            are aware of political movements and are often, in fact, tired of hearing about politics on social media. Additionally, much of the work on online political discussion in the U.S. 
-                            context focuses on traditional political elites and speech that discusses American electoral politics. However, there exist other influential accounts on social media besides 
-                            political elites, and there are other topics of political discussion besides American electoral politics; there is still work to be done to understand who mobilizes with a 
-                            political movement, when they do so, and to what extent they engage. The present work targets these questions, aided by a unique combination of mixed methods analyses, a dataset of 
-                            the following relationships in 2020 of 1.4 million American voters linked to Twitter/X accounts, and an archive of the Twitter/X Decahose, a 10% random streaming sample of all tweets. 
-                            Using a recently proposed method for clustering frequently followed accounts, we create a taxonomy of account clusters, ranging from golf turf enthusiasts to liberal activists. We 
-                            then examine the mobilization of these clusters after George Floyd&apos;s murder, measuring levels of discussion of U.S. electoral politics and of the Black Lives Matter movement. 
-                            Our findings show that seemingly apolitical elites actually mobilized more after Floyd&apos;s death than political elites did. We also emphasize the importance of temporality in measuring 
-                            mobilization. While Twitter/X users may not see much political talk on average, significant spikes in political and BLM-related discourse occurred after Floyd&apos;s death, and these 
-                            resulted in persistent changes in levels of BLM-related discussion. Our findings problematize current conceptions of online political behavior and suggest new ways to investigate 
-                            civic engagement on social media.</p>
+                            <a href="https://link.springer.com/article/10.1140/epjds/s13688-026-00727-1"<p><b>Paper</b></p></a>
                         </div>
 
                         <h3> Justice in Child Welfare Policy: Towards the Development of a Contextual Ethics Framework for Deployment of AI in Human Service Systems.</h3>
