@@ -33,7 +33,7 @@ export default function Research() {
                         <div className={styles.coauthors}> Alyssa Smith, <u>Ahana Bhattacharya</u>, Holliday Sims, and Kenneth Joseph</div>
                         {/* <div className={styles.conference}></div> */}
                         <div className={styles.abstract}>
-                            <a href="https://link.springer.com/article/10.1140/epjds/s13688-026-00727-1"<p><b>Paper</b></p></a>
+                            <p><b><a href="https://link.springer.com/article/10.1140/epjds/s13688-026-00727-1">Paper</a></b></p>
                         </div>
 
                         <h3> Justice in Child Welfare Policy: Towards the Development of a Contextual Ethics Framework for Deployment of AI in Human Service Systems.</h3>
